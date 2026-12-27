@@ -658,70 +658,70 @@ html = https://raw.githubusercontent.com/psi-im/contentdownloader/master/iconset
 
 [skins]
 name = Black
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-black/skin-black.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-black/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/black/skin-black.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/black/black.html
 
 [skins]
 name = Blue
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-blue/skin-blue.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-blue/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/blue/skin-blue.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/blue/blue.html
 
 [skins]
 name = Breath Dark
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-breath_dark/skin-breath_dark.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-breath_dark/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/breath_dark/skin-breath_dark.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/breath_dark/breath_dark.html
 
 [skins]
 name = Brushed Metal
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-brushed_metal/skin-brushed_metal.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-brushed_metal/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/brushed_metal/skin-brushed_metal.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/brushed_metal/brushed_metal.html
 
 [skins]
 name = Dark
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-dark/skin-dark.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-dark/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/dark/skin-dark.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/dark/dark.html
 
 [skins]
 name = Default
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-default/skin-default.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-default/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/skin-default.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/default.html
 
 [skins]
 name = LunnaCat
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-lunnacat/skin-lunnacat.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-lunnacat/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/LunnaCat/skin-lunnacat.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/LunnaCat/LunnaCat.html
 
 [skins]
 name = Native Mac (Bottom tabs)
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-nativemac_tb/skin-nativemac_tb.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-nativemac_tb/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/native_mac/skin-nativemac_tb.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/native_mac/NativeMac_tb.html
 
 [skins]
 name = Native Mac (Top tabs)
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-nativemac_tt/skin-nativemac_tt.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-nativemac_tt/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/native_mac/skin-nativemac_tt.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/mac/native_mac/NativeMac_tt.html
 
 [skins]
 name = Night
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-night/skin-night.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-night/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/night/skin-night.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/night/night.html
 
 [skins]
 name = Orange
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-orange/skin-orange.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-orange/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/orange/skin-orange.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/orange/orange.html
 
 [skins]
 name = QIP Infium
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-qip_infium/skin-qip_infium.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-qip_infium/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/qip_infium/skin-qip_infium.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/qip_infium/qip_infium.html
 
 [skins]
 name = Sky
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-sky/skin-sky.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-sky/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/sky/skin-sky.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/sky/sky.html
 
 [skins]
 name = Tkabber
-url = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-tkabber/skin-tkabber.skin.json
-html = https://raw.githubusercontent.com/psi-im/resources/master/skin-packages/skin-tkabber/preview.html
+url = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/tkabber/skin-tkabber.skin.json
+html = https://raw.githubusercontent.com/psi-im/resources/master/skins/universal/tkabber/tkabber.html
