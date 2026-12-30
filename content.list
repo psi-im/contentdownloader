@@ -540,6 +540,11 @@ name = stellar-icq
 url = https://raw.githubusercontent.com/psi-im/resources/master/iconsets/roster/stellar-icq.jisp
 
 [iconsets/roster]
+name = Stellar Mono Dark
+url = https://raw.githubusercontent.com/psi-im/resources/master/iconsets/roster/stellar-mono-dark.jisp
+html = https://raw.githubusercontent.com/psi-im/contentdownloader/master/iconsets/roster/stellar-mono-dark.html
+
+[iconsets/roster]
 name = stellar
 url = https://raw.githubusercontent.com/psi-im/resources/master/iconsets/roster/stellar.jisp
 
